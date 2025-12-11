@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Elite | Cafetería de Especialidad</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="img/favicon.ico">
+</head>
+<body>
+    <!-- Barra de navegación -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-coffee"></i>
+                <span>Café Elite</span>
+            </a>
+            
+            <div class="nav-links">
+                <a href="index.html" class="active"><i class="fas fa-home"></i> Inicio</a>
+                <a href="#menu"><i class="fas fa-utensils"></i> Menú</a>
+                <a href="nosotros.html"><i class="fas fa-users"></i> Nosotros</a>
+                <a href="#contacto"><i class="fas fa-map-marker-alt"></i> Contacto</a>
+                <div class="nav-buttons">
+                    <a href="login.html" class="btn btn-outline"><i class="fas fa-sign-in-alt"></i> Ingresar</a>
+                    <a href="registro.html" class="btn btn-primary"><i class="fas fa-user-plus"></i> Registrarse</a>
+                </div>
+            </div>
+            
+            <div class="cart-icon">
+                <a href="carrito.html">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+            
+            <button class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-slider">
+            <div class="slide active">
+                <div class="slide-content">
+                    <h1>El Arte del Café de Especialidad</h1>
+                    <p>Descubre sabores únicos en cada taza, preparados por nuestros expertos baristas</p>
+                    <a href="#menu" class="btn btn-primary btn-large">Ver Menú <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="slide">
+                <div class="slide-content">
+                    <h1>Nuevo: Tostado de Temporada</h1>
+                    <p>Prueba nuestro exclusivo café etíope con notas de frutos del bosque y chocolate</p>
+                    <a href="#menu" class="btn btn-primary btn-large">Descubrir <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="slide">
+                <div class="slide-content">
+                    <h1>Pastelería Artesanal</h1>
+                    <p>Deliciosos postres hechos a mano para acompañar tu bebida favorita</p>
+                    <a href="#menu" class="btn btn-primary btn-large">Explorar <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="slider-controls">
+            <button class="slider-prev"><i class="fas fa-chevron-left"></i></button>
+            <button class="slider-next"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <!-- Sección de características -->
+    <section class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>¿Por qué elegir Café Elite?</h2>
+                <p>Calidad y experiencia en cada detalle</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h3>Granos Selectos</h3>
+                    <p>Trabajamos con los mejores productores de café de especialidad de América Latina</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Baristas Certificados</h3>
+                    <p>Nuestro equipo cuenta con certificaciones internacionales en preparación de café</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Horario Extendido</h3>
+                    <p>Abiertos de lunes a domingo de 7:00 am a 10:00 pm para tu conveniencia</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Envío a Domicilio</h3>
+                    <p>Disfruta de nuestros productos en la comodidad de tu hogar con delivery rápido</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección del menú -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nuestro Menú Exclusivo</h2>
+                <p>Selección de bebidas y alimentos preparados con pasión</p>
+            </div>
+            
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">Todo</button>
+                <button class="filter-btn" data-filter="bebidas">Bebidas</button>
+                <button class="filter-btn" data-filter="comidas">Comidas</button>
+                <button class="filter-btn" data-filter="postres">Postres</button>
+            </div>
+            
+            <div class="menu-grid" id="menu-container">
+                <!-- Los productos se cargarán dinámicamente desde productos.js -->
+            </div>
+            
+            <div class="text-center">
+                <a href="carrito.html" class="btn btn-primary btn-large">
+                    <i class="fas fa-shopping-cart"></i> Ver Carrito
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de testimoniales -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Lo que dicen nuestros clientes</h2>
+                <p>Experiencias reales en Café Elite</p>
+            </div>
+            
+            <div class="testimonial-slider">
+                <div class="testimonial active">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>El mejor café que he probado en la ciudad. Los baristas son muy profesionales y el ambiente es perfecto para trabajar o relajarse.</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Cliente">
+                        <div>
+                            <h4>María González</h4>
+                            <p>Cliente frecuente</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>Sus croissants son una delicia. Vengo cada fin de semana con mi familia. El servicio es excelente y todo tiene un sabor increíble.</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/men/54.jpg" alt="Cliente">
+                        <div>
+                            <h4>Carlos Rodríguez</h4>
+                            <p>Cliente desde 2020</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>Como amante del café, puedo decir que Café Elite tiene los mejores granos de especialidad. Su método de preparación resalta cada nota de sabor.</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Cliente">
+                        <div>
+                            <h4>Ana Martínez</h4>
+                            <p>Bloguera gastronómica</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de contacto -->
+    <section id="contacto" class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Visítanos</h2>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Dirección</h4>
+                            <p>Av. Principal 123, Colonia Centro<br>Ciudad de México, CDMX 06000</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Horario</h4>
+                            <p>Lunes a Viernes: 7:00 am - 10:00 pm<br>Sábado y Domingo: 8:00 am - 11:00 pm</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p>(55) 1234-5678</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@cafeelite.com</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-map">
+                    <div class="map-placeholder">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <p>Mapa interactivo de ubicación</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-coffee"></i>
+                        <span>Café Elite</span>
+                    </a>
+                    <p>Desde 2010 sirviendo el mejor café de especialidad con dedicación y pasión por los sabores auténticos.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="#menu">Menú</a></li>
+                        <li><a href="nosotros.html">Nosotros</a></li>
+                        <li><a href="carrito.html">Carrito</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Términos y Condiciones</a></li>
+                        <li><a href="#">Política de Privacidad</a></li>
+                        <li><a href="#">Aviso de Cookies</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Suscríbete</h4>
+                    <p>Recibe nuestras promociones y novedades directamente en tu correo.</p>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="Tu correo electrónico" required>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Café Elite. Todos los derechos reservados.</p>
+                <p>Desarrollado con <i class="fas fa-heart"></i> para los amantes del buen café</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/productos.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/animaciones.js"></script>
+    <script src="js/carrito.js"></script>
+</body>
+</html>
